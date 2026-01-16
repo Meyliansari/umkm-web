@@ -1,0 +1,46 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background: #1b4332;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+  url('https://images.unsplash.com/photo-1509099836639-18ba1795216d');
+  background-size: cover;
+  color: white;
+  padding: 130px 0;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.card {
+  border-radius: 15px;
+  border: none;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0,0,0,.2);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+}
+
+.tentang {
+  background: #f8f9fa;
+}
+
+footer {
+  background: #1b4332;
+  color: white;
+}
